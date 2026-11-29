@@ -27,7 +27,6 @@ Cubrir las seis sesiones y aspirar a los 20 puntos de la rúbrica. Maximizar el 
 | [Enunciado.pdf](Enunciado.pdf) | Norma académica, 8 páginas. |
 | [simulador.py](simulador.py) | Motor oficial, carga dinámica, física y UI. |
 | [equipo_base.py](equipo_base.py) | Vistas, utilidades y facción de referencia. |
-| [AGENTS.md](AGENTS.md) | Instrucciones permanentes de desarrollo. |
 | [README.md](README.md) | Manual técnico, diseño, progreso, resultados y rúbrica. |
 | [equipoA.py](equipoA.py) | Facción Ares. |
 | [requirements.txt](requirements.txt), [.gitignore](.gitignore) | Dependencias fijadas y exclusión de temporales. |
